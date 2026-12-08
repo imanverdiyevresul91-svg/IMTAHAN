@@ -1,0 +1,17 @@
+[
+    {
+        "id": "cat001",
+        "ad": "Electronics",
+        "aciqlama": "Telefon ve kompyuterler"
+    },
+    {
+        "id": "cat002",
+        "ad": "Clothing",
+        "aciqlama": "Geyim mehsullari"
+    },
+    {
+        "id": "cat003",
+        "ad": "Books",
+        "aciqlama": "Muxtelif kitablar"
+    }
+]

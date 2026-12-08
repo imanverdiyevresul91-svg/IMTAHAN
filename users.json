@@ -1,0 +1,22 @@
+[
+    {
+        "id": "08117ce2",
+        "ad": "Super",
+        "soyad": "Admin",
+        "email": "admin@mail.com",
+        "sifre": "3b612c75a7b5048a435fb6ec81e52ff92d6d795a8b5a9c17070f6a63c97a53b2",
+        "rol": "admin",
+        "blok": false,
+        "tarix": "2026-12-08"
+    },
+    {
+        "id": "59ce49b9",
+        "ad": "resul",
+        "soyad": "imanverdiyev",
+        "email": "resulimanverdiyev91@gmail.com",
+        "sifre": "02fc54edd92949b9db112b69f7f3b357d87b8bd9c757680c7574012a9183c6a0",
+        "rol": "customer",
+        "blok": false,
+        "tarix": "2026-12-08"
+    }
+]

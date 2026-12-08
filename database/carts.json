@@ -1,0 +1,13 @@
+[
+    {
+        "musteri_id": "usr001",
+        "mehsullar": [
+            {
+                "mehsul_id": "prd002",
+                "ad": "Mouse",
+                "qiymet": 25.0,
+                "miqdar": 2
+            }
+        ]
+    }
+]

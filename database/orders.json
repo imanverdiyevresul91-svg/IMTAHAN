@@ -1,0 +1,18 @@
+[
+    {
+        "sifaris_id": "ord001",
+        "musteri_id": "usr001",
+        "mehsullar": [
+            {
+                "mehsul_id": "prd004",
+                "ad": "Python Kitabi",
+                "qiymet": 15.0,
+                "miqdar": 1
+            }
+        ],
+        "cem_qiymet": 15.0,
+        "adres": "Baki seheri, Nizami kuc. 10",
+        "status": "Pending",
+        "tarix": "2026-12-08"
+    }
+] 

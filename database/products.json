@@ -1,0 +1,42 @@
+[
+    {
+        "id": "prd001",
+        "ad": "Laptop",
+        "aciqlama": "Ofis ve ders ucun noutbuk",
+        "qiymet": 1200.0,
+        "stok": 10,
+        "cat_id": "cat001",
+        "aktiv": true,
+        "created_at": "2026-12-08"
+    },
+    {
+        "id": "prd002",
+        "ad": "Wireless Mouse",
+        "aciqlama": "Simsiz kompyuter sicani",
+        "qiymet": 25.0,
+        "stok": 30,
+        "cat_id": "cat001",
+        "aktiv": true,
+        "created_at": "2026-12-08"
+    },
+    {
+        "id": "prd003",
+        "ad": "T-Shirt",
+        "aciqlama": "Pambiq koynek",
+        "qiymet": 20.0,
+        "stok": 25,
+        "cat_id": "cat002",
+        "aktiv": true,
+        "created_at": "2026-12-08"
+    },
+    {
+        "id": "prd004",
+        "ad": "Python Kitabi",
+        "aciqlama": "Baslangic seviye proqramlasdirma",
+        "qiymet": 15.0,
+        "stok": 12,
+        "cat_id": "cat003",
+        "aktiv": true,
+        "created_at": "2026-12-08"
+    }
+]
