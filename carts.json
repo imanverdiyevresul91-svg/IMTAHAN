@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "musteri_id": "a1b2c3d4",
+    "mehsullar": [
+      {
+        "mehsul_id": "p1001",
+        "ad": "Kompyuter",
+        "qiymet": 1200.0,
+        "miqdar": 1
+      },
+      {
+        "mehsul_id": "p1002",
+        "ad": "Sican",
+        "qiymet": 25.0,
+        "miqdar": 2
+      }
+    ]
+  }
+]
