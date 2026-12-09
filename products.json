@@ -1,1 +1,167 @@
-[]
+[
+    {
+        "id": 1,
+        "name": "Laptop",
+        "description": "Gaming ve is ucun laptop",
+        "price": 1500,
+        "stock": 10,
+        "category_id": 1,
+        "is_active": true,
+        "created_at": "2026-12-01",
+        "updated_at": "2026-12-01"
+    },
+    {
+        "id": 2,
+        "name": "Wireless Mouse",
+        "description": "Simsiz maus",
+        "price": 30,
+        "stock": 50,
+        "category_id": 5,
+        "is_active": true,
+        "created_at": "2026-12-01",
+        "updated_at": "2026-12-01"
+    },
+    {
+        "id": 3,
+        "name": "Mechanical Keyboard",
+        "description": "Mexaniki klaviatura",
+        "price": 120,
+        "stock": 20,
+        "category_id": 1,
+        "is_active": true,
+        "created_at": "2026-12-01",
+        "updated_at": "2026-12-01"
+    },
+    {
+        "id": 4,
+        "name": "Smart Watch",
+        "description": "Agilli saat",
+        "price": 250,
+        "stock": 15,
+        "category_id": 1,
+        "is_active": true,
+        "created_at": "2026-12-01",
+        "updated_at": "2026-12-01"
+    },
+    {
+        "id": 5,
+        "name": "Headphones",
+        "description": "Qulaqliq",
+        "price": 90,
+        "stock": 30,
+        "category_id": 5,
+        "is_active": true,
+        "created_at": "2026-12-01",
+        "updated_at": "2026-12-01"
+    },
+    {
+        "id": 6,
+        "name": "T-Shirt",
+        "description": "Pambiq futbolka",
+        "price": 25,
+        "stock": 40,
+        "category_id": 2,
+        "is_active": true,
+        "created_at": "2026-12-01",
+        "updated_at": "2026-12-01"
+    },
+    {
+        "id": 7,
+        "name": "Jeans",
+        "description": "Goy cins salvar",
+        "price": 65,
+        "stock": 25,
+        "category_id": 2,
+        "is_active": true,
+        "created_at": "2026-12-01",
+        "updated_at": "2026-12-01"
+    },
+    {
+        "id": 8,
+        "name": "Hoodie",
+        "description": "Isti hudili kofta",
+        "price": 55,
+        "stock": 18,
+        "category_id": 2,
+        "is_active": true,
+        "created_at": "2026-12-01",
+        "updated_at": "2026-12-01"
+    },
+    {
+        "id": 9,
+        "name": "Python Basics Book",
+        "description": "Python oyrenmek ucun kitab",
+        "price": 35,
+        "stock": 12,
+        "category_id": 3,
+        "is_active": true,
+        "created_at": "2026-12-01",
+        "updated_at": "2026-12-01"
+    },
+    {
+        "id": 10,
+        "name": "Clean Code Book",
+        "description": "Kod yazmaq haqqinda kitab",
+        "price": 45,
+        "stock": 8,
+        "category_id": 3,
+        "is_active": true,
+        "created_at": "2026-12-01",
+        "updated_at": "2026-12-01"
+    },
+    {
+        "id": 11,
+        "name": "Coffee Maker",
+        "description": "Qehve bisiren aparat",
+        "price": 110,
+        "stock": 10,
+        "category_id": 4,
+        "is_active": true,
+        "created_at": "2026-12-01",
+        "updated_at": "2026-12-01"
+    },
+    {
+        "id": 12,
+        "name": "Blender",
+        "description": "Metbex blenderi",
+        "price": 75,
+        "stock": 14,
+        "category_id": 4,
+        "is_active": true,
+        "created_at": "2026-12-01",
+        "updated_at": "2026-12-01"
+    },
+    {
+        "id": 13,
+        "name": "Desk Lamp",
+        "description": "Masa lampasi",
+        "price": 40,
+        "stock": 22,
+        "category_id": 4,
+        "is_active": true,
+        "created_at": "2026-12-01",
+        "updated_at": "2026-12-01"
+    },
+    {
+        "id": 14,
+        "name": "Backpack",
+        "description": "Gundelik bel cantasi",
+        "price": 60,
+        "stock": 16,
+        "category_id": 5,
+        "is_active": true,
+        "created_at": "2026-12-01",
+        "updated_at": "2026-12-01"
+    },
+    {
+        "id": 15,
+        "name": "Power Bank",
+        "description": "10000 mAh power bank",
+        "price": 50,
+        "stock": 0,
+        "category_id": 5,
+        "is_active": true,
+        "created_at": "2026-12-01",
+        "updated_at": "2026-12-01"
+    }
+]
